@@ -38,7 +38,7 @@ if choix_menu == "🏠 Accueil":
     st.write("**Votre sécurité numérique, notre priorité !**")
     st.write("📍 Intervention partout à Pointe-Noire")
     st.write("📞 **WhatsApp : 06-803-89-75**")
-    st.info("👆 Clique sur les **deux traits ☰ en haut à gauche** pour ouvrir le menu.")
+    
     
     col1, col2 = st.columns(2)
     with col1:
