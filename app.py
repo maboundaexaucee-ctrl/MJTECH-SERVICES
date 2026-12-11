@@ -5,7 +5,7 @@ import datetime
 st.set_page_config(page_title="Assistance + Boutique Congo", page_icon="🩺")
 
 # TON NUMERO - DÉJÀ MIS : 06-803-89-75
-TON_NUMERO = "24268038975"
+TON_NUMERO = "242068038975"
 
 # --- PRIX DES PANNES - TOI TU CHANGES ICI ---
 PRIX = {
@@ -28,7 +28,7 @@ choix_menu = st.sidebar.radio(
 )
 st.sidebar.write("---")
 st.sidebar.write("📍 Pointe-Noire | Brazzaville")
-st.sidebar.write("📞 WhatsApp : 06-803-89-75")
+st.sidebar.write("📞 WhatsApp : 24206-803-89-75")
 # ================= ACCUEIL =================
 if choix_menu == "🏠 Accueil":
     # TA PHOTO MJ TECH SERVICES
