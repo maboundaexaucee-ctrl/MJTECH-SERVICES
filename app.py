@@ -32,7 +32,7 @@ st.sidebar.write("📞 WhatsApp : 06-803-89-75")
 # ================= ACCUEIL =================
 if choix_menu == "🏠 Accueil":
     # TA PHOTO MJ TECH SERVICES
-    st.image("mjtech.jpg", use_container_width=True)
+    st.image("ChatGPT Image 26 sept. 2026, 12_06_46.png", use_container_width=True)
 
     st.title("🩺 MJ TECH SERVICES")
     st.write("**Votre sécurité numérique, notre priorité !**")
