@@ -13,6 +13,7 @@ PRIX = {
     "Ordinateur lent": "10.000 FCFA",
     "Écran noir": "25.000 FCFA",
     "Écran bleu": "15.000 FCFA",
+    "S'allume et s'éteint": "15.000FCFA",
     "Virus informatique": "5000 FCFA",
     "Imprimante ne s'allume pas": "50 000 FCFA",
     "Bourrage papier": "5.000 FCFA",
