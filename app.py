@@ -12,6 +12,7 @@ PRIX = {
     "L'ordinateur ne démarre pas": "50.000 FCFA",
     "Ordinateur lent": "10.000 FCFA",
     "Écran noir": "25.000 FCFA",
+    "Écran bleu": "15.000 FCFA",
     "Virus informatique": "5000 FCFA",
     "Imprimante ne s'allume pas": "50 000 FCFA",
     "Bourrage papier": "5.000 FCFA",
@@ -112,7 +113,7 @@ elif choix_menu == "🩺 Assistance / Dépannage":
     if btn_autre: st.session_state.categorie = "Autres"
 
     problemes = {
-        "Ordinateur": ["L'ordinateur ne démarre pas","Ordinateur lent","Écran noir","Virus informatique"],
+        "Ordinateur": ["L'ordinateur ne démarre pas","Ordinateur lent","Écran noir","Virus informatique","S'allume et s'éteint",],
         "Imprimante": ["Imprimante ne s'allume pas","Bourrage papier","Impression floue"],
         "Réseau / Internet": ["Pas de connexion Internet","Wi-Fi non détecté"],
         "Autres": ["Installation logiciel","Installation Pack Office","Mot de passe oublié"]
